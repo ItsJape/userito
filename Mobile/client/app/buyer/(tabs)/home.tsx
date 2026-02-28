@@ -12,7 +12,7 @@ import Categories from "@/components/Categories";
 import QuantityModal from "@/components/QuantityModal";
 import SearchBar from "@/components/SearchBar";
 
-import { icons } from "@/constants/icons";
+
 import { images } from "@/constants/image";
 import { useCart } from "@/context/CartContext";
 import { Ionicons } from "@expo/vector-icons";
@@ -158,7 +158,7 @@ export default function Home() {
               </TouchableOpacity>
 
               <Image
-                source={icons.logo}
+                
                 className="w-14 h-14 mt-20 mb-5 mx-auto"
               />
 
